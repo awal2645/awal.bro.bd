@@ -12,7 +12,7 @@
   <meta name="geo.region" content="BD-E" />
   <meta name="geo.placename" content="Rajshahi" />
   <link rel="canonical" href="https://awal.bro.bd/" />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="alternate" hreflang="en" href="https://awal.bro.bd/" />
 
   <meta property="og:type" content="website" />
@@ -31,8 +31,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=20261220-2" />
 
+  @verbatim
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,6 +74,7 @@
     ]
   }
   </script>
+  @endverbatim
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to work</a>
@@ -100,7 +102,7 @@
   <header class="topbar" id="topbar">
     <a class="brand magnetic" href="#hero" aria-label="Homepage">AWAL<span>.</span></a>
     <nav class="nav-center" aria-label="Primary">
-      <a href="#work">Work</a><a href="#archive">Catalog</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#work">Work</a><a href="#archive">Catalog</a><a href="#services">Services</a><a href="{{ route('tools.index') }}">Tools</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
     <div class="top-actions">
       <span class="availability"><i></i>Available for selected projects</span>
@@ -117,8 +119,9 @@
       <a href="#work" style="--d:0"><small>01</small>Selected work<b>↗</b></a>
       <a href="#archive" style="--d:1"><small>02</small>Full catalog<b>↗</b></a>
       <a href="#services" style="--d:2"><small>03</small>Capabilities<b>↗</b></a>
-      <a href="#about" style="--d:3"><small>04</small>About<b>↗</b></a>
-      <a href="#contact" style="--d:4"><small>05</small>Contact<b>↗</b></a>
+      <a href="{{ route('tools.index') }}" style="--d:3"><small>04</small>Free tools<b>↗</b></a>
+      <a href="#about" style="--d:4"><small>05</small>About<b>↗</b></a>
+      <a href="#contact" style="--d:5"><small>06</small>Contact<b>↗</b></a>
     </nav>
     <div class="mm-foot">
       <a class="mm-cta" href="mailto:hello@awal.bro.bd">Start a project <b>↗</b></a>
@@ -164,6 +167,37 @@
 
     <section class="intro section-dark" id="intro" data-scene="intro">
       <div class="intro-label reveal">01 / ENGINEERING WITH RANGE</div>
+      <div class="path-emblem" id="pathEmblem" aria-hidden="true">
+        <svg viewBox="0 0 440 104">
+          <path id="pePath" class="pe-track" d="M30,66 C85,66 85,36 140,36 S195,66 250,66 S315,36 370,36"/>
+          <path class="pe-flow" d="M30,66 C85,66 85,36 140,36 S195,66 250,66 S315,36 370,36"/>
+          <g class="pe-node n1" transform="translate(30 66)">
+            <circle class="pe-burst" r="9"><animate attributeName="r" dur="3.6s" repeatCount="indefinite" values="9;24;24" keyTimes="0;.22;1"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values=".9;0;0" keyTimes="0;.22;1"/></circle>
+            <circle class="pe-ring" r="9"/><circle class="pe-core" r="3.5"/>
+          </g>
+          <g class="pe-node n2" transform="translate(140 36)">
+            <circle class="pe-burst" r="9" opacity="0"><animate attributeName="r" dur="3.6s" repeatCount="indefinite" values="9;9;24;24" keyTimes="0;.333;.553;1"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;.333;.553;1"/></circle>
+            <circle class="pe-ring" r="9"/><circle class="pe-core" r="3.5"/>
+          </g>
+          <g class="pe-node n3" transform="translate(250 66)">
+            <circle class="pe-burst" r="9" opacity="0"><animate attributeName="r" dur="3.6s" repeatCount="indefinite" values="9;9;24;24" keyTimes="0;.667;.887;1"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;.9;0;0" keyTimes="0;.667;.887;1"/></circle>
+            <circle class="pe-ring" r="9"/><circle class="pe-core" r="3.5"/>
+          </g>
+          <g class="pe-node n4" transform="translate(370 36)">
+            <circle class="pe-burst" r="9" opacity="0"><animate attributeName="r" dur="3.6s" repeatCount="indefinite" values="9;9;30" keyTimes="0;.96;1"/><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;.9" keyTimes="0;.96;1"/></circle>
+            <circle class="pe-ring" r="11"/>
+            <path class="pe-rocket" d="M-4,4 4,-4 M-2,-4 4,-4 4,2"/>
+          </g>
+          <g class="pe-sparks" transform="translate(370 36)">
+            <path d="M16,-16 24,-24 M20,0 30,0 M0,-20 0,-30"/>
+          </g>
+          <circle class="pe-packet" r="4.5"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#pePath"/></animateMotion></circle>
+          <text class="pe-label" x="30" y="96" text-anchor="middle">BACKEND</text>
+          <text class="pe-label" x="140" y="14" text-anchor="middle">FRONTEND</text>
+          <text class="pe-label" x="250" y="96" text-anchor="middle">INFRA</text>
+          <text class="pe-label pe-launch" x="370" y="96" text-anchor="middle">LAUNCH</text>
+        </svg>
+      </div>
       <div class="intro-statement reveal-split">I work across the full product path — <em>backend, frontend, infrastructure and launch.</em> One technical brain, fewer handoffs, faster decisions.</div>
       <div class="marquee-wrap" aria-hidden="true">
         <div class="marquee track-left">LARAVEL <b>✦</b> REACT <b>✦</b> NEXT.JS <b>✦</b> TYPESCRIPT <b>✦</b> LINUX <b>✦</b> NGINX <b>✦</b></div>
@@ -289,7 +323,45 @@
     </section>
 
     <section class="archive section-dark" id="archive" data-scene="archive">
-      <div class="section-head">
+      <div class="section-head archive-head">
+        <div class="live-emblem" id="liveEmblem" aria-hidden="true">
+          <svg viewBox="0 0 240 240">
+            <defs>
+              <radialGradient id="leGlow"><stop offset="0" stop-color="var(--acid)" stop-opacity=".3"/><stop offset="1" stop-color="var(--acid)" stop-opacity="0"/></radialGradient>
+              <clipPath id="leClip"><circle cx="120" cy="108" r="78"/></clipPath>
+            </defs>
+            <circle class="le-glow" cx="120" cy="108" r="104" fill="url(#leGlow)"/>
+            <ellipse class="le-orbit" cx="120" cy="108" rx="110" ry="30" transform="rotate(-18 120 108)"/>
+            <circle class="le-sphere" cx="120" cy="108" r="78"/>
+            <g clip-path="url(#leClip)">
+              <ellipse class="le-lat" cx="120" cy="108" rx="78" ry="16"/>
+              <ellipse class="le-lat" cx="120" cy="70" rx="68" ry="12"/>
+              <ellipse class="le-lat" cx="120" cy="146" rx="68" ry="12"/>
+              <ellipse class="le-mer m1" cx="120" cy="108" rx="78" ry="78"/>
+              <ellipse class="le-mer m2" cx="120" cy="108" rx="78" ry="78"/>
+              <ellipse class="le-mer m3" cx="120" cy="108" rx="78" ry="78"/>
+              <ellipse class="le-mer m4" cx="120" cy="108" rx="78" ry="78"/>
+            </g>
+            <path class="le-arc a1" d="M88,84 Q116,44 150,74"/>
+            <path class="le-arc a2" d="M150,74 Q184,100 160,128"/>
+            <path class="le-arc a3" d="M104,140 Q134,166 160,128"/>
+            <path class="le-arc a4" d="M72,118 Q94,88 128,104"/>
+            <g class="le-ping p1" transform="translate(88 84)"><circle class="le-ring" r="4"/><circle class="le-dot" r="3"/></g>
+            <g class="le-ping p2" transform="translate(150 74)"><circle class="le-ring" r="4"/><circle class="le-dot" r="3"/></g>
+            <g class="le-ping p3" transform="translate(160 128)"><circle class="le-ring" r="4"/><circle class="le-dot" r="3"/></g>
+            <g class="le-ping p4" transform="translate(104 140)"><circle class="le-ring" r="4"/><circle class="le-dot" r="3"/></g>
+            <g class="le-ping p5" transform="translate(128 104)"><circle class="le-ring" r="4"/><circle class="le-dot" r="3"/></g>
+            <g class="le-ping p6" transform="translate(72 118)"><circle class="le-ring" r="4"/><circle class="le-dot" r="3"/></g>
+            <g transform="rotate(-18 120 108)">
+              <circle class="le-sat" r="4.5"><animateMotion dur="7s" repeatCount="indefinite" path="M10,108 a110,30 0 1,0 220,0 a110,30 0 1,0 -220,0"/></circle>
+            </g>
+            <g class="le-badge">
+              <rect x="74" y="204" width="92" height="26" rx="13"/>
+              <circle class="le-live" cx="91" cy="217" r="4"/>
+              <text x="102" y="221" id="liveEmblemCount">LIVE</text>
+            </g>
+          </svg>
+        </div>
         <div class="section-index reveal">02b / FULL CATALOG</div>
         <h2 class="reveal">Every live<br><span>product, one place.</span></h2>
         <p class="reveal">Filter by type, search by name, or open a live URL. The selected work above is the highlight reel.</p>
@@ -314,6 +386,40 @@
 
     <section class="services section-light" id="services" data-scene="services">
       <div class="section-head services-head">
+        <div class="cap-emblem" id="capEmblem" data-cap="0" aria-hidden="true">
+          <svg viewBox="0 0 240 240">
+            <defs>
+              <path id="emOrbitText" d="M120,14 a106,106 0 1,1 0,212 a106,106 0 1,1 0,-212"/>
+              <radialGradient id="emGlow"><stop offset="0" stop-color="var(--violet)" stop-opacity=".35"/><stop offset="1" stop-color="var(--violet)" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle class="em-glow" cx="120" cy="120" r="92" fill="url(#emGlow)"/>
+            <g class="em-text">
+              <text><textPath href="#emOrbitText" textLength="660" lengthAdjust="spacing">FRONTEND ✦ BACKEND ✦ INFRA ✦ SHIP ✦ FRONTEND ✦ BACKEND ✦ INFRA ✦ SHIP ✦</textPath></text>
+            </g>
+            <g class="em-ring">
+              <circle cx="120" cy="120" r="88" class="em-dash"/>
+              <circle cx="120" cy="32" r="4" class="em-node n1"/>
+              <circle cx="196" cy="164" r="3" class="em-node n2"/>
+              <circle cx="44" cy="164" r="3.5" class="em-node n3"/>
+            </g>
+            <line x1="120" y1="44" x2="120" y2="196" class="em-beam"/>
+            <g class="em-layer l3">
+              <path class="em-side" d="M70,148 120,176 120,184 70,156Z M120,176 170,148 170,156 120,184Z"/>
+              <path class="em-top" d="M120,120 170,148 120,176 70,148Z"/>
+            </g>
+            <g class="em-layer l2">
+              <path class="em-side" d="M70,120 120,148 120,156 70,128Z M120,148 170,120 170,128 120,156Z"/>
+              <path class="em-top" d="M120,92 170,120 120,148 70,120Z"/>
+              <path class="em-mark" d="M108,116 100,120 108,124 M132,116 140,120 132,124 M123,112 117,128"/>
+            </g>
+            <g class="em-layer l1">
+              <path class="em-side" d="M70,92 120,120 120,128 70,100Z M120,120 170,92 170,100 120,128Z"/>
+              <path class="em-top" d="M120,64 170,92 120,120 70,92Z"/>
+              <circle class="em-mark-dot" cx="120" cy="92" r="5"/>
+            </g>
+            <circle class="em-packet" cx="120" cy="44" r="3.5"/>
+          </svg>
+        </div>
         <div class="section-index reveal">03 / CAPABILITIES</div>
         <h2 class="reveal">One developer.<br><span>The whole path.</span></h2>
         <p class="reveal">No decorative skill bars. These are the areas I use to ship real products.</p>
@@ -397,7 +503,7 @@
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="./projects.js"></script>
-  <script src="script.js"></script>
+  <script src="/projects.js?v=20261220-2"></script>
+  <script src="/script.js?v=20261220-2"></script>
 </body>
 </html>

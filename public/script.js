@@ -228,7 +228,9 @@
 
   // ---------- Capability image morphing ----------
   const capRows=$$('.cap-row'), capImgs=$$('.cap-image');
-  function activateCap(index){capRows.forEach((r,i)=>r.classList.toggle('is-active',i===index));capImgs.forEach((im,i)=>im.classList.toggle('is-active',i===index));}
+  const capEmblem=$('#capEmblem');
+  if(reduced) $$('.path-emblem svg').forEach(s=>s.pauseAnimations());
+  function activateCap(index){capRows.forEach((r,i)=>r.classList.toggle('is-active',i===index));capImgs.forEach((im,i)=>im.classList.toggle('is-active',i===index));if(capEmblem)capEmblem.dataset.cap=index;}
   capRows.forEach((row,i)=>{row.addEventListener('mouseenter',()=>activateCap(i));row.addEventListener('focusin',()=>activateCap(i));});
   const capObserver=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){const i=capRows.indexOf(e.target);if(i>-1)activateCap(i)}})},{rootMargin:'-35% 0px -45% 0px',threshold:.01});
   capRows.forEach(r=>capObserver.observe(r));
@@ -280,6 +282,13 @@
       return [p.title, p.description, ...(p.tags || []), p.category].join(' ').toLowerCase().includes(q);
     });
     meta.textContent = `${list.length} live site${list.length === 1 ? '' : 's'} · ${activeFilter === 'all' ? 'all categories' : CAT_LABEL[activeFilter]}`;
+    const liveEmblem = $('#liveEmblem');
+    if (liveEmblem) {
+      $('#liveEmblemCount').textContent = `${list.length} LIVE`;
+      liveEmblem.dataset.filter = activeFilter;
+      liveEmblem.classList.remove('is-bump'); void liveEmblem.offsetWidth; liveEmblem.classList.add('is-bump');
+      if (reduced) liveEmblem.querySelector('svg').pauseAnimations();
+    }
     if (!list.length) {
       grid.innerHTML = `<p class="empty-state">No live sites match that filter. Try another category or search.</p>`;
       return;

@@ -5,7 +5,7 @@ return [
     'updated' => '2026-12-20',
 
     // Bump after changing any file in public/js/tools to bust browser caches.
-    'version' => '20261220-5',
+    'version' => '20261221-2',
 
     'categories' => [
         'bangla' => 'Bangla',
@@ -63,6 +63,29 @@ return [
                 ['Why does my Bijoy text look like English letters?', 'Bijoy text is stored as Latin characters that only look Bangla in fonts like SutonnyMJ. Converting to Unicode makes it real Bangla text that works everywhere — Facebook, Gmail, websites and search engines.'],
                 ['Are conjuncts (যুক্তাক্ষর) converted correctly?', 'Yes. The converter reorders pre-base vowel signs (ি, ে, ৈ), reph (র্) and phala forms, so words like প্রধানমন্ত্রী, বিশ্ববিদ্যালয় and স্বাধীনতা convert correctly in both directions.'],
                 ['Is my text uploaded?', 'No. Conversion runs entirely in your browser.'],
+            ],
+        ],
+
+        'facebook-video-downloader' => [
+            'name' => 'Facebook Video Downloader',
+            'short' => 'Download public Facebook videos and Reels in HD or SD — MP4 with sound.',
+            'title' => 'Facebook Video Downloader — Download FB Videos & Reels in HD (MP4)',
+            'description' => 'Free Facebook video downloader. Paste a public Facebook video, Reel, Watch or fb.watch link and download it in HD or SD as MP4 with sound. No app, no sign-up, works on mobile.',
+            'keywords' => 'facebook video downloader, fb video download, download facebook reels, facebook reel downloader, fb video downloader hd, ফেসবুক ভিডিও ডাউনলোড, fb video save',
+            'category' => 'media',
+            'glyph' => 'f↓',
+            'accent' => ['#4f8cff', '#53e8ff'],
+            'steps' => [
+                'On Facebook, open the video or Reel, tap Share → Copy link.',
+                'Paste the link here — the video is fetched automatically.',
+                'Choose HD for best quality or SD for a smaller file that plays on every phone, then tap Download.',
+            ],
+            'faqs' => [
+                ['Which Facebook videos can I download?', 'Public videos, Reels and Watch videos that anyone can see without logging in. Private videos, private groups, stories and videos shared only with friends cannot be downloaded.'],
+                ['Why does the video open instead of downloading on my phone?', 'Some mobile browsers play MP4 files directly. Tap the ⋮ menu or Share button on the video and choose Download or Save to Files.'],
+                ['HD or SD — which should I pick?', 'HD gives the best picture. SD is smaller and uses the H.264 format, which plays on every phone, WhatsApp and older devices.'],
+                ['Is it legal to download Facebook videos?', 'Download only your own videos or videos you have permission to save. Re-uploading someone else’s video without permission can break copyright law and Facebook’s terms.'],
+                ['Are the videos stored on this site?', 'No. The tool only finds the video’s public link; the file downloads directly from Facebook’s servers and nothing is saved here.'],
             ],
         ],
 

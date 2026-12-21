@@ -10,6 +10,7 @@
   <meta name="author" content="Md Abdul Awal" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#05060a" />
+  <meta name="csrf-token" content="{{ csrf_token() }}" />
   <link rel="canonical" href="@yield('canonical')" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 

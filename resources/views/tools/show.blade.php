@@ -4,6 +4,7 @@
 @section('description', $tool['description'])
 @section('keywords', $tool['keywords'])
 @section('canonical', route('tools.show', $tool['slug']))
+@section('og_image', url(file_exists(public_path('og/tools/'.$tool['slug'].'.jpg')) ? '/og/tools/'.$tool['slug'].'.jpg' : '/og/tools.jpg'))
 
 @push('jsonld')
 @php

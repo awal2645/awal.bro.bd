@@ -11,20 +11,29 @@
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#05060a" />
   <meta name="csrf-token" content="{{ csrf_token() }}" />
+  @include('partials.site-verification')
   <link rel="canonical" href="@yield('canonical')" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
+  @php($ogImage = trim($__env->yieldContent('og_image')) ?: url('/og/tools.jpg'))
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:site_name" content="Awal — Free Developer & SEO Tools" />
+  <meta property="og:site_name" content="Awal Tools" />
   <meta property="og:title" content="@yield('title')" />
   <meta property="og:description" content="@yield('description')" />
   <meta property="og:url" content="@yield('canonical')" />
-  <meta property="og:image" content="{{ url('/assets/awal-original.png') }}" />
+  <meta property="og:image" content="{{ $ogImage }}" />
+  <meta property="og:image:secure_url" content="{{ $ogImage }}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="@yield('title')" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="@yield('title')" />
   <meta name="twitter:description" content="@yield('description')" />
-  <meta name="twitter:image" content="{{ url('/assets/awal-original.png') }}" />
+  <meta name="twitter:image" content="{{ $ogImage }}" />
+  <meta name="twitter:image:alt" content="@yield('title')" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -2,7 +2,7 @@
 
 return [
 
-    'updated' => '2026-12-20',
+    'updated' => '2026-12-21',
 
     // Bump after changing any file in public/js/tools to bust browser caches.
     'version' => '20261221-2',
@@ -75,6 +75,7 @@ return [
             'category' => 'media',
             'glyph' => 'f↓',
             'accent' => ['#4f8cff', '#53e8ff'],
+            'og_tagline' => 'HD & SD · No app · Works on mobile',
             'steps' => [
                 'On Facebook, open the video or Reel, tap Share → Copy link.',
                 'Paste the link here — the video is fetched automatically.',

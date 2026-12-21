@@ -11,22 +11,32 @@
   <meta name="theme-color" content="#05060a" />
   <meta name="geo.region" content="BD-E" />
   <meta name="geo.placename" content="Rajshahi" />
+  @include('partials.site-verification')
   <link rel="canonical" href="https://awal.bro.bd/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="alternate" hreflang="en" href="https://awal.bro.bd/" />
 
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="profile" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Awal — Full-Stack Developer" />
   <meta property="og:title" content="Md Abdul Awal — Full-Stack Developer | Laravel, React &amp; Linux" />
   <meta property="og:description" content="Portfolio of Md Abdul Awal: Laravel and React products, client platforms and open-source work. Based in Rajshahi, Bangladesh." />
   <meta property="og:url" content="https://awal.bro.bd/" />
-  <meta property="og:image" content="https://awal.bro.bd/assets/awal-original.png" />
+  <meta property="og:image" content="https://awal.bro.bd/og/home.jpg" />
+  <meta property="og:image:secure_url" content="https://awal.bro.bd/og/home.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Md Abdul Awal — Full-Stack Developer, Rajshahi, Bangladesh" />
+  <meta property="profile:first_name" content="Md Abdul" />
+  <meta property="profile:last_name" content="Awal" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Md Abdul Awal — Full-Stack Developer" />
   <meta name="twitter:description" content="Laravel, React, Next.js, TypeScript and Linux. Products, client work and open source from Rajshahi, Bangladesh." />
-  <meta name="twitter:image" content="https://awal.bro.bd/assets/awal-original.png" />
+  <meta name="twitter:image" content="https://awal.bro.bd/og/home.jpg" />
+  <meta name="twitter:image:alt" content="Md Abdul Awal — Full-Stack Developer" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

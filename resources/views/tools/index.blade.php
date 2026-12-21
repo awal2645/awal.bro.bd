@@ -1,8 +1,9 @@
 @extends('layouts.tools')
 
-@section('title', 'Free Online Tools for Developers, SEO & Bangla')
-@section('description', 'Free, fast and private online tools by Md Abdul Awal: JSON formatter, taka in words (Bangla & English), meta tag generator, password generator, Base64 and word counter. No sign-up, everything runs in your browser.')
-@section('keywords', 'free online tools, developer tools, seo tools, bangla tools, taka in words, json formatter, password generator')
+@section('title', 'Free Online Tools — Bangla, PDF, Image, QR & Video Tools')
+@section('description', 'Free, fast and private online tools: Facebook video downloader, Bijoy to Unicode, today’s Bangla date, image compressor, merge PDF, QR code generator, age calculator, taka in words and more. No sign-up.')
+@section('keywords', 'free online tools, bangla tools, facebook video downloader, bijoy to unicode, bangla date today, image compressor, merge pdf, qr code generator, age calculator, taka in words')
+@section('og_image', url('/og/tools.jpg'))
 @section('canonical', route('tools.index'))
 
 @push('jsonld')

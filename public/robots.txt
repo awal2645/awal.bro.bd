@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tools/*/fetch
 
 Sitemap: https://awal.bro.bd/sitemap.xml
